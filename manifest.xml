@@ -18,7 +18,7 @@
 
   <DefaultSettings>
     <!-- ★★★ 請修改這裡：換成你的 GitHub Pages 網址 ★★★ -->
-    <SourceLocation DefaultValue="https://yourname.github.io/ppt-svg-tool/taskpane.html" />
+    <SourceLocation DefaultValue="https://aaasdream.github.io/PTTAddIN/taskpane.html" />
   </DefaultSettings>
 
   <Permissions>ReadWriteDocument</Permissions>
